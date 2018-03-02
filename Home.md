@@ -12,6 +12,12 @@ https://www.railstutorial.org/book
 
 [2.3.5 Deploying the toy app](https://github.com/murat-aka/ruby1/commit/7c8218dafcf17ed09b0025406a0cf85b18cd699e)
 
+[Screenshots](https://www.railstutorial.org/book/toy_app#sec-a_user_tour)
+
+Finished App
+
+![toy app](https://ibin.co/3tUvhnBWHmS4.png)
+
 ## 2.4.1 What we learned in this chapter
 
 * Scaffolding automatically creates code to model data and interact with it through the web.
