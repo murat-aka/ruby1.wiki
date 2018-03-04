@@ -28,7 +28,7 @@ Finished App
 * Rails comes with built-in functions for defining associations between different data models.
 * We can interact with Rails applications at the command line using the Rails console.
 
-### [Previous Chapter](https://github.com/murat-aka/ruby/wiki) <-----------> [Next Chapter]()
+### [Previous Chapter](https://github.com/murat-aka/ruby/wiki) <-----------> [Next Chapter](https://github.com/murat-aka/ruby3/wiki)
 
 
 
